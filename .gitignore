@@ -39,7 +39,7 @@ desktop.ini
 
 # Test files
 .pytest_cache/
-.coverage
+.coveragex  
 htmlcov/
 
 # Build/distribution
