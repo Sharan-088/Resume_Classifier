@@ -1,0 +1,48 @@
+# Virtual Environment
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Model files (large binaries)
+models/*.pkl
+models/*.joblib
+
+# Dataset files (can be large)
+dataset/raw/*.csv
+dataset/processed/*.csv
+
+# Storage folder (classified resumes - personal data)
+storage/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build/distribution
+dist/
+build/
+*.egg-info/
